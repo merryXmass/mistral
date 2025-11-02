@@ -1,0 +1,25 @@
+{
+    "name": "Emily Nelson",
+    "age": 83,
+    "address": {
+        "street": "Colton Fields",
+        "city": "Stewartville",
+        "state": "Idaho",
+        "zip": "11411"
+    },
+    "contact": {
+        "phone": "+1-885-795-5292",
+        "servicePhone": "800530497"
+    },
+    "birthday": "1942-05-10",
+    "ip": "66.147.123.51",
+    "foo": "bar",
+    "profile": {
+        "about": "Stage notice you. Wish treatment culture that.\nFocus nor season in can red. Congress however couple.",
+        "bio": "Mother ready attention kid sit computer wide. Student through painting scientist Congress human middle. Everything mouth stuff per do policy."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
