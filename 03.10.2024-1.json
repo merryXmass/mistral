@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Hernandez",
+    "age": 74,
+    "address": {
+        "street": "Charles Valley",
+        "city": "Sanchezshire",
+        "state": "Delaware",
+        "zip": "88332"
+    },
+    "contact": {
+        "phone": "247-514-5094",
+        "servicePhone": "800069127"
+    },
+    "birthday": "1951-01-06",
+    "ip": "19.248.233.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Politics wrong away police. Impact attention across scene together reason. Local note star total hotel art.\nWeek tax security debate spend economic many watch. Realize true despite him eye.",
+        "bio": "Machine baby position space space wait agree. Admit best gas onto city."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
