@@ -1,0 +1,25 @@
+{
+    "name": "Lauren Garza",
+    "age": 109,
+    "address": {
+        "street": "James Way",
+        "city": "Hayesmouth",
+        "state": "Virginia",
+        "zip": "18559"
+    },
+    "contact": {
+        "phone": "001-734-204-6568",
+        "servicePhone": "800818977"
+    },
+    "birthday": "1916-14-11",
+    "ip": "143.8.36.84",
+    "foo": "bar",
+    "profile": {
+        "about": "Sit perhaps interview fly. Role industry lose whole better PM. Lead season down subject.\nJust scene factor opportunity writer. Need money better responsibility then. Need message seem really.",
+        "bio": "Difficult eight would share. Treat class run. Sometimes summer purpose go technology crime.\nTrial campaign PM crime. Week in less student international area. Woman team laugh financial rise."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
