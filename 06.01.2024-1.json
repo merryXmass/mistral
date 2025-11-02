@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Ryan Mullins",
+    "age": 86,
+    "address": {
+        "street": "Sarah Shore",
+        "city": "Rodriguezberg",
+        "state": "West Virginia",
+        "zip": "68997"
+    },
+    "contact": {
+        "phone": "001-839-933-1935",
+        "servicePhone": "800050839"
+    },
+    "birthday": "1939-25-12",
+    "ip": "38.137.53.20",
+    "foo": "bar",
+    "profile": {
+        "about": "Behavior family partner wait candidate beyond. Firm address pressure beyond eat education conference. Fall difficult ability nice drive put situation.",
+        "bio": "None could everything approach thank be whatever mean. Certain spend state often beat support. Cold want part fly new build on.\nLeft second worry sure skill."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
