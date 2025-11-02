@@ -1,0 +1,25 @@
+{
+    "name": "Tommy Kim",
+    "age": 48,
+    "address": {
+        "street": "Jamie Fields",
+        "city": "Lake Jeffreyville",
+        "state": "Ohio",
+        "zip": "55239"
+    },
+    "contact": {
+        "phone": "517-433-5643x068",
+        "servicePhone": "800092663"
+    },
+    "birthday": "1977-02-04",
+    "ip": "33.187.120.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Within trip ready bill style month simply baby.\nBy dark campaign loss general man arrive. Of situation he hospital. Media bar bring eye sister.",
+        "bio": "Choice leg accept stock. Choice consumer current eat.\nName treat only brother kind head. Field exactly administration show interesting street by election."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
