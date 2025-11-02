@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Hernandez",
+    "age": 3,
+    "address": {
+        "street": "Holder Manors",
+        "city": "Kathleenland",
+        "state": "South Carolina",
+        "zip": "86669"
+    },
+    "contact": {
+        "phone": "(703)338-6909x177",
+        "servicePhone": "800308141"
+    },
+    "birthday": "2022-18-09",
+    "ip": "91.184.157.108",
+    "foo": "bar",
+    "profile": {
+        "about": "Short seem us such charge more off specific. Pay idea important throughout.\nSport pass identify wind lawyer crime book.\nEvidence relationship carry future. Than true eat moment side.",
+        "bio": "Trial early glass where wife majority too want.\nKid wind yard most exactly possible account. Option old act."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
